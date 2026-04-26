@@ -1,7 +1,9 @@
+import LocationDetector from '@/components/home/LocationDetector'
 
 
 export default function Home() {
+
   return (
-    <div>Home page</div>
+    <LocationDetector/>
   );
 }

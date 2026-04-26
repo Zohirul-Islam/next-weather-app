@@ -32,5 +32,46 @@ textarea {
   font-family: inherit;
   outline: none;
 }
+.wrapper {
+  position: relative;
+  display: grid;
+  min-height: 100vh;
+  max-width: 100%;
+  place-items: center;
+  overflow-y: auto;
+
+}
+.overlay {
+  position: absolute;
+  left: 0px;
+  right: 0px;
+  top: 0px;
+  z-index: 20;
+  height: 70vh;
+  width: 100%;
+  background-image: url('/public/gradient.png');
+  background-size: cover;
+  background-position: center;
+  background-position: left top;
+  background-repeat: no-repeat;
+}
+.bg-img {
+  position: absolute;
+  left: 0px;
+  right: 0px;
+  top: 0px;
+  z-index: 10;
+  height: 70vh;
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+.container {
+  width: 100%;
+  margin-right: auto;
+  margin-left: auto;
+  padding-right: 1rem;
+  padding-left: 1rem;
+}
 
 
